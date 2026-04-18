@@ -1,0 +1,65 @@
+{
+  "version": 8,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "core.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "jargon_dictionary.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "utils.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "persistence.py": {
+      "name": "persistence.py",
+      "module": "utils",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "report_generator.py": {
+      "name": "report_generator.py",
+      "module": "reporting",
+      "status": "skipped",
+      "dependencies": [
+        "core",
+        "jargon_dictionary"
+      ],
+      "failures": 2
+    },
+    "config_manager.py": {
+      "name": "config_manager.py",
+      "module": "utils",
+      "status": "skipped",
+      "dependencies": [
+        "persistence"
+      ],
+      "failures": 2
+    },
+    "document_parser.py": {
+      "name": "document_parser.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "utils"
+      ],
+      "failures": 2
+    }
+  },
+  "last_updated": "2026-04-18T13:40:27.100555"
+}
